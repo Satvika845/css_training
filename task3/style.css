@@ -1,0 +1,28 @@
+/* element styling (element selectors)*/
+h1{
+    text-align: center;
+    color: red;
+    font-size: medium;
+    font-style: oblique;
+}
+/*grouping selector*/
+h3,p{
+    text-align: center;
+    color:purple;
+}
+/*universal */
+*{
+    background-color: aquamarine;
+    margin: 30px;
+}
+/*id selectors*/
+#para2
+{
+    text-align: left;
+}
+.align
+{
+    font-size: 30px;
+    color: chocolate;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}

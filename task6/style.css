@@ -1,0 +1,47 @@
+/* Link Styling */
+
+/* Unvisited link */
+a:link {
+    color: blue;
+    text-decoration: none;
+}
+
+/* Visited link */
+a:visited {
+    color: purple;
+}
+
+/* Mouse over link */
+a:hover {
+    color: red;
+    text-decoration: underline;
+}
+
+/* Active link */
+a:active {
+    color: green;
+}
+
+/* Navigation Menu */
+.nav-menu {
+    list-style-type: none;   /* Remove bullets */
+    padding: 0;
+    margin: 0;
+}
+
+.nav-menu li {
+    display: inline-block;
+    margin-right: 20px;
+    padding: 10px;
+}
+
+/* Feature List */
+.feature-list {
+    list-style-type: square;     /* Square bullets */
+    list-style-position: inside; /* Bullets inside */
+}
+
+.feature-list li {
+    padding: 5px;
+    margin: 5px 0;
+}

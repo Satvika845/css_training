@@ -1,0 +1,14 @@
+/*aligns text center and add backgroung color*/
+body{
+    text-align: center;
+    background-color:greenyellow ;
+}
+/*styling button*/
+.button
+{
+    background-color: red;
+    cursor: pointer;
+    text-align: center;
+    border-width: 5px;
+
+}

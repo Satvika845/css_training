@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Box Model & Layout Control</title>
+    <style>
+        /* Event Card Styling */
+        .eventCard {
+            border: 2px solid #333;
+            padding: 20px;
+            margin: 20px;
+            background-color: #f5f5f5;
+            border-radius: 8px;
+        }
+
+        /* Form Field Outline */
+        input:focus {
+            outline: 3px solid blue;
+        }
+
+        /* visibility: hidden */
+        .hidden-box {
+            visibility: hidden;
+            border: 1px solid red;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        /* display: none */
+        .none-box {
+            display: none;
+            border: 1px solid green;
+            padding: 10px;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="eventCard">
+        <h2>Tech Event 2026</h2>
+        <p>This card demonstrates margin, padding, and border.</p>
+    </div>
+
+    <h3>Form Example</h3>
+    <form>
+        <input type="text" placeholder="Enter Name"><br><br>
+        <input type="email" placeholder="Enter Email">
+    </form>
+
+    <h3>Visibility vs Display</h3>
+
+    <p>Text Before</p>
+
+    <div class="hidden-box">
+        This box uses visibility: hidden
+    </div>
+
+    <div class="none-box">
+        This box uses display: none
+    </div>
+
+    <p>Text After</p>
+
+</body>
+</html>

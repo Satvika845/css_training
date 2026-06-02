@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Web Design</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 1.2vw;
+        }
+
+        /* Navigation */
+        nav {
+            background: #333;
+            padding: 2vh;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            margin: 0 2vw;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+
+        /* Responsive Flexbox Layout */
+        .container {
+            display: flex;
+            gap: 2%;
+            padding: 3%;
+        }
+
+        .card {
+            flex: 1;
+            padding: 2%;
+            border: 1px solid #ccc;
+            text-align: center;
+        }
+
+        img {
+            width: 50%;
+            height: auto;
+        }
+
+        /* Media Query for screens smaller than 768px */
+        @media screen and (max-width: 768px) {
+
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            nav ul li {
+                margin: 10px 0;
+            }
+
+            body {
+                font-size: 14px;
+            }
+
+            img {
+                width: 80%;
+            }
+
+            .container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Events</a></li>
+            <li><a href="#">Gallery</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="card">
+            <h2>Event 1</h2>
+            <img src="https://via.placeholder.com/300" alt="Event">
+            <p>Community gathering and activities.</p>
+        </div>
+
+        <div class="card">
+            <h2>Event 2</h2>
+            <img src="https://via.placeholder.com/300" alt="Event">
+            <p>Sports and cultural programs.</p>
+        </div>
+
+        <div class="card">
+            <h2>Event 3</h2>
+            <img src="https://via.placeholder.com/300" alt="Event">
+            <p>Workshops and competitions.</p>
+        </div>
+    </div>
+
+</body>
+</html>

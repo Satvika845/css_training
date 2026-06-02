@@ -1,0 +1,12 @@
+body{
+    background-color: #a5a0b8;
+    
+    background-image:url("https://upload.wikimedia.org/wikipedia/commons/9/96/Nature_celebrating_India.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original");
+}
+h1{
+    background: linear-gradient(to right red ,yellow);
+}
+p
+{
+    color:rgb(10,50,70);
+}

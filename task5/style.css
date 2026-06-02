@@ -1,0 +1,22 @@
+body{
+     font-family: "Black Ops One", system-ui;
+}
+
+h1 {
+    font-family: Arial, sans-serif;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: bold;
+}
+
+p {
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-style: italic;
+    font-weight: normal;
+
+    text-align: justify;
+    text-transform: capitalize;
+    letter-spacing: 1px;
+    line-height: 1.6;
+}
